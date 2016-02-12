@@ -27,7 +27,7 @@ Although FormulaEngine is intended to include working code for example uses, inc
 Following is a list of major concepts in the FormulaEngine universe, sorted alphabetically:
 
  * [[Actions|FormulaEngine-Concepts---Actions]]
- * Archetypes
+ * [[Archetypes|FormulaEngine-Concepts---Archetypes]]
  * Entities
  * Events
  * Formulas
