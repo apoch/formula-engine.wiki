@@ -45,6 +45,7 @@ Following is a list of design elements and features in FormulaMUD, sorted alphab
 
  * Commands
  * Items
+ * Monsters
  * Rooms
  * Text
  * Users
