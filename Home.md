@@ -32,6 +32,7 @@ Following is a list of major concepts in the FormulaEngine universe, sorted alph
  * [[Entities|FormulaEngine-Concepts---Entities]]
  * [[Events|FormulaEngine-Concepts---Events]]
  * Formulas
+ * Functions
  * Lists
  * Properties
  * Worlds
